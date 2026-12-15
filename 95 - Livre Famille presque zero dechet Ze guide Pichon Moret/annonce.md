@@ -30,7 +30,7 @@ Maison non fumeur, sans animaux.
 ## Prix
 
 - Prix proposé : 5 €
-- Repère : prix imprimé au dos masqué au feutre (15 € environ, à peine lisible) ; même niveau que « La récup facile » et les guides pratiques du dressing. Estimation sans annonce comparable consultée
+- Repère : prix imprimé au dos masqué au feutre (15 € environ, à peine lisible) ; un peu au-dessus de « La récup facile » (article 87, 3 €), ce guide étant plus épais et plus recherché. Estimation sans annonce comparable consultée
 
 ## Points à vérifier
 
