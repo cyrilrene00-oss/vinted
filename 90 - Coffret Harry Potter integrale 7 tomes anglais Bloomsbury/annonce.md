@@ -31,9 +31,9 @@ Maison non fumeur, sans animaux.
 - Catégorie : Divertissement > Livres > Littérature et fiction (fantasy ; à défaut : Jeunesse et jeunes adultes)
 - Titre / auteur : Harry Potter - The Complete Collection, J.K. Rowling
 - Langue : Anglais
-- ISBN : à relever au dos du coffret (deux tirages de ce coffret existent : 9781408850756, de 2013, et 9781408898659, de 2018)
+- ISBN : 9781408898659 (coffret, tirage de 2018 ; déduit du tome 4, ISBN 978-1-4088-9465-1 avec logo Wizarding World, réédition de 2018 ; si un autre ISBN figure au dos du coffret, c'est celui-là qui fait foi)
 - État : Bon état (indiqué par Cyril le 15/12/2026)
-- Format de colis : lourd (environ 2,6 à 2,9 kg selon le tirage, à peser)
+- Format de colis : lourd (environ 2,9 kg d'après les libraires, à peser)
 
 ## Prix
 
@@ -41,7 +41,7 @@ Maison non fumeur, sans animaux.
 
 ## Points à vérifier
 
-- ISBN du coffret à relever pour le champ Vinted
+- ISBN du coffret déduit du tome 4 : à confirmer s'il est imprimé sur le coffret
 - Photo 01 pivotée d'un quart de tour pour que les couvertures soient à l'endroit (original pris de côté)
 
 ## Photos
@@ -49,3 +49,5 @@ Maison non fumeur, sans animaux.
 1. 01-couvertures.jpg (photo principale, les 7 couvertures)
 2. 02-tranches-coffret.jpg (les 7 tomes dans le coffret)
 3. 03-coffret.jpg (face du coffret)
+
+Non publiée : 04-isbn-tome4.jpg (dos du tome 4, gardée pour référence)
